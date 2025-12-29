@@ -1,4 +1,12 @@
+<div align="center">
+
+![Python](https://img.shields.io/badge/python-3.10+-blue.svg)
+![Streamlit](https://img.shields.io/badge/Streamlit-1.28+-FF4B4B.svg)
+![License](https://img.shields.io/badge/license-MIT-green.svg)
+![Code Style](https://img.shields.io/badge/code%20style-black-000000.svg)
+
 # AI Document Summarizer
+</div>
 
 A comprehensive document analysis and summarization system with support for PDFs, Excel files, and web content. Features domain-specific prompts for Finance, Medical, Legal, and Technical documents.
 
